@@ -42,7 +42,7 @@
     "graceful-fs": "^4.2.6",
     "jsonfile": "^2.4.0",
     "moment": "^2.29.1",
-    "mongodb": "^3.1.13",
+    "mongodb": "^7.9.0",
     "node-alias": "^1.0.4",
     "nodemailer": "^6.4.16",
     "progress": "^1.1.8",
