@@ -44,7 +44,7 @@
     "moment": "^2.29.1",
     "mongodb": "^7.9.0",
     "node-alias": "^1.0.4",
-    "nodemailer": "^6.4.16",
+    "nodemailer": "^10.1.4",
     "progress": "^1.1.8",
     "request": "^2.88.2",
     "tmp": "0.0.31",
