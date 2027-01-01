@@ -131,7 +131,10 @@ https://github.com/mattpocock/skills/tree/4ae2317ddb22b046e26455e4f9c9b3aaaf6221
   user asked you to implement or fix something and gave no other instruction,
   commit the completed work with a conventional commit, push the task branch, and
   create or update a PR. For questions, reviews, investigation, or a request to
-  keep work local, do not publish: leave changes uncommitted and report the diff.
+  keep work local, do not commit, push, or otherwise publish the work without
+  separate authorization: leave changes uncommitted and report the diff to the
+  user. Post GitHub review findings only as the `pr-review` skill and the user's
+  posting limits allow.
   Report exact remaining work when authentication or checks block delivery.
 - Prefer `dev` where the repository documents that integration branch; verify
   the live branch and workflow rather than assuming every repository uses it.
@@ -154,14 +157,18 @@ https://github.com/mattpocock/skills/tree/4ae2317ddb22b046e26455e4f9c9b3aaaf6221
   When a merge is explicitly authorized, use rebase merge only
   (`gh pr merge N --rebase`); squash and merge commits are disabled by the merge
   method policy (`docs/merge-method-policy.md`). The policy is not authorization.
+  If repository instructions reserve merging for a person, do not merge through
+  any interface, even when asked to merge: give the user the PR link.
 - Describe the behavior change, rationale, acceptance-criterion/test mapping,
   command results, changed and overall coverage evidence, self-reviewed base
   and head, unresolved limitations, and rollout/rollback notes when applicable
   in the PR. Check CI against the pushed SHA; pending CI remains pending. Report
   the PR link and distinguish verified results from work awaiting review.
-- After substantial work, if a memory or notes tool is connected, save only short
-  durable facts and reasons. Do not store secrets, raw transcripts, or temporary
-  task state.
+- After substantial work, save only short durable facts and reasons, and only to
+  a memory that the user or repository instructions designate for them. A
+  connected tool is not permission: never write to a shared workspace on that
+  basis, and save nothing when asked to keep work local or private. Do not store
+  secrets, raw transcripts, or temporary task state.
 
 Keep communication concise, use standard keyboard punctuation, and explain
 material uncertainty without repeatedly asking for routine permission.

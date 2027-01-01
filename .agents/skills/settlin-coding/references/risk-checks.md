@@ -29,7 +29,9 @@ cannot establish accessibility. For React/Next.js, consider reviewed Vercel
 React best practices and web design guidelines when installed; repository
 conventions and user instructions govern conflicts. Use the existing signed-in
 browser when a flow depends on the user's session; an isolated profile cannot
-prove that flow works.
+prove that flow works. Before using it, confirm that the signed-in account,
+tenant and environment are the ones the task covers, and change no data without
+authorization. Use a test account when it can show the same behavior.
 
 ## Service and data integration
 
