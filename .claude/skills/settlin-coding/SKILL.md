@@ -3,7 +3,7 @@ name: settlin-coding
 description: Implement, debug, refactor, and review code in Settlin repositories using local engineering standards, isolated worktrees, behavior-focused tests, and verified PR delivery. Use for coding tasks and fixes; do not use for general research, prose-only requests, or production deployment execution.
 license: MIT
 metadata:
-  version: "0.1.5" # x-release-please-version
+  version: "0.1.6" # x-release-please-version
 ---
 
 # Settlin coding
